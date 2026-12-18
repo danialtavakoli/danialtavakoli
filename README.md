@@ -10,7 +10,7 @@ Android developer based in Genoa, Italy. I build apps with Kotlin, Jetpack Compo
 
 ## Tech
 
-Kotlin · Jetpack Compose · Kotlin Multiplatform · MVVM/MVI · Coroutines/Flow · Hilt/Koin · Retrofit · Clean Architecture · Python · TypeScript
+Kotlin · Jetpack Compose · Kotlin Multiplatform · Python · TypeScript
 
 ## GitHub Stats
 
